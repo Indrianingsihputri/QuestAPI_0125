@@ -1,10 +1,13 @@
 package com.example.pertemuan10.apiservice
 
-import com.example.mydatasiswa.modeldata.DataSiswa
+import com.example.pertemuan10.modeldata.DataSiswa
 import retrofit2.Response
 import retrofit2.http.Body
+import retrofit2.http.DELETE
 import retrofit2.http.GET
 import retrofit2.http.POST
+import retrofit2.http.PUT
+import retrofit2.http.Query
 
 interface ServiceApiSiswa {
     @GET("bacateman.php")
@@ -12,4 +15,7 @@ interface ServiceApiSiswa {
 
     @POST("insertTM.php")
     suspend fun postDataSiswa(@Body dataSiswa: DataSiswa): Response<Void>
+
+    @GET("baca1Teman.php/{id}")
+    suspend fun getSatuSiswa(@Query("id") id: Int): DataSiswa
 }
