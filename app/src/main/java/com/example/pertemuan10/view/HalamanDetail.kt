@@ -39,7 +39,6 @@ import com.example.pertemuan10.uicontroller.route.DestinasiDetail
 import com.example.pertemuan10.viewmodel.DetailViewModel
 import com.example.pertemuan10.viewmodel.PenyediaViewModel
 import com.example.pertemuan10.viewmodel.StatusUIDetail
-import com.example.pertemuan10.viewmodel.provider.PenyediaViewModel
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
