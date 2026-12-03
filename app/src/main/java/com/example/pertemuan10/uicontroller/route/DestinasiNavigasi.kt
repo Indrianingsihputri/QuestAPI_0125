@@ -1,6 +1,6 @@
 package com.example.pertemuan10.uicontroller.route
 
-object DestinasiNavigasi {
+interface DestinasiNavigasi {
     val route: String
     val titleRes: Int
 }
